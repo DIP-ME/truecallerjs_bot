@@ -41,6 +41,7 @@ let tgChatId: number | undefined;
  */
 Deno.serve(
   {
+	  port: Number(Deno.env.get("PORT") ?? 8000),
     // deno-lint-ignore no-explicit-any
     onError(error: any): Response {
       let message: string | undefined;
